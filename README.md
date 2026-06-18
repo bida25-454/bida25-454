@@ -5,8 +5,11 @@ Bsc Business Intelligence & Data Analytics Student
 Web Developer
 Cloud Computing Enthusiast
 Data Analytics & Big Data Learner
+
 #About me 
+
 Hardworking passion driven web developer
+
 I’m currently learning about:
 - Power BI
 - Advanced Javascript
